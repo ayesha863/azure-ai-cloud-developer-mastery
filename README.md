@@ -70,7 +70,7 @@ You need:
 - **[Azure Functions Core Tools](https://learn.microsoft.com/azure/azure-functions/functions-run-local)** (`func`) — from Part C
 
 ```bash
-git clone https://github.com/neemydev/azure-ai-cloud-developer-mastery
+git clone https://github.com/ayesha863/azure-ai-cloud-developer-mastery
 cd azure-ai-cloud-developer-mastery
 
 cp .env.example .env      # then fill in your own values
@@ -116,5 +116,5 @@ lesson  →  intent.md  →  spec.md  →  plan.md  →  build  →  tested
 ---
 
 <div align="center">
-<sub>Built while learning, by <a href="https://github.com/neemydev">neemydev</a>.</sub>
+<sub>Built while learning, by <a href="https://github.com/ayesha863">ayesha863</a>.</sub>
 </div>

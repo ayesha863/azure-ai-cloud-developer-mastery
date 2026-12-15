@@ -88,7 +88,7 @@ The `azure_cost_guard` hook makes sure only you run commands that create or dele
 
 | # | Section | Microsoft Learn | Status |
 |---|---|---|---|
-| 1 | Azure basics: subscription, resource group, region, `az` CLI, a cost budget, how to delete everything. Signing in from Python with `DefaultAzureCredential` and managed identity (idea only). | — | ⬜ |
+| 1 | Azure basics: subscription, resource group, region, `az` CLI, a cost budget, how to delete everything. Signing in from Python with `DefaultAzureCredential` and managed identity (idea only). | — | 🟨 |
 | 2 | The agent skeleton: a plain Python loop with the 5 tools, all **fake** (data in memory). Tests with a fake model. | — | ⬜ |
 
 ## Part B — AI data · exam area 25–30%

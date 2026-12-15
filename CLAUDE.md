@@ -111,8 +111,8 @@ Add terms the user asks for. When a new key term comes up, **suggest** adding it
 - Docker Desktop is installed. Azure CLI (`az`) and Azure Functions Core Tools (`func`) must be installed
   by the user (see README "You need").
 - Git repo on branch `main`.
-- **GitHub: PERSONAL account only (`neemydev`), never the work one.**
-  - Commit identity (set locally in this repo): `neemydev <neemydev@gmail.com>`. Never remove the local setting.
+- **GitHub: PERSONAL account only (`ayesha863`), never the work one.**
+  - Commit identity (set locally in this repo): `ayesha863 <ayeshaashraf863@gmail.com>`. Never remove the local setting.
 - `.env` is created by the user from `.env.example`. The model and embeddings provider is chosen in the
   first intent (`specs/shop_agent/001-...`).
 
